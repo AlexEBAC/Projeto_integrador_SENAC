@@ -1,0 +1,44 @@
+respostas para projeto integrador
+
+Por que o sistema baratão system foi pensado?
+
+O baratão system foi pensado para ajudar o proprietário do estabelecimento de venda de móveis usados a administrar seu negócio.
+
+O crescimento e o deslocamento populacional para grandes centros em busca de oportunidades, principalmente dos mais jovens em busca de uma formação universitária tem exposto uma demanda por locais de moradia, mesmo que temporário, para sua preparação. Aliada a essa evolução, a procura por móveis alternativos não novos que atendam esse período também tem crescido proporcionalmente. Nesse contexto, o Baratão System surge como uma ferramenta de apoio a administração e gerenciamento de um negócio voltado para o mercado de móveis usados.
+
+quais problemas ele solucionará?
+
+Esse nicho de empreendimento de móveis usados tem vários problemas relacionados a controle de material para venda e insumos para manutenção do seu estoque. Contribuir na Administração de clientes e colaboradores. E, principalmente, a exposição e a oferta do seu material ao mercado consumidor necessitando de uma plataforma que faça essa exposição e mostre as condições e qualidade dos produtos.
+
+quais as funcionalidades básicas?
+
+O Baratão System proporcionará: 
+cadastro do material em estoque; 
+cadastro do cliente; 
+controle de material de insumos;
+cadastro de colaboradores;
+gerenciamento da empresa com controle de financeiro, emissão de relatórios, agendamento de visitas técnicas para orçamentos; 
+
+
+O que conterá o sistema:
+funcionalidades:
+- 
+
+
+
+
+
+
+condições:
+- 
+
+
+
+
+
+
+
+estrutura:
+-
+
+
